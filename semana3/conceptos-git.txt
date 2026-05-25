@@ -1,0 +1,8 @@
+Repositorio : Lugar donde se almacena un proyecto y todos sus archivos.
+También guarda el historial de cambios realizados en el código.
+
+Commit: Registro de los cambios hechos en un proyecto en un momento específico.
+Funciona como una “foto” del avance del trabajo.
+
+Push: Acción de enviar los commits del computador local a un repositorio remoto.
+Permite actualizar el proyecto en plataformas como GitHub
